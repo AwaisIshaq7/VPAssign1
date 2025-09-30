@@ -1,0 +1,11 @@
+C:\Users\DELL\source\repos\VPAssign1\bin\Debug\VPAssign1.exe.config
+C:\Users\DELL\source\repos\VPAssign1\bin\Debug\VPAssign1.exe
+C:\Users\DELL\source\repos\VPAssign1\bin\Debug\VPAssign1.pdb
+C:\Users\DELL\source\repos\VPAssign1\obj\Debug\VPAssign1.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\VPAssign1\obj\Debug\StockROIApp.Form1.resources
+C:\Users\DELL\source\repos\VPAssign1\obj\Debug\VPAssign1.csproj.GenerateResource.cache
+C:\Users\DELL\source\repos\VPAssign1\obj\Debug\VPAssign1.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\VPAssign1\obj\Debug\VPAssign1.exe
+C:\Users\DELL\source\repos\VPAssign1\obj\Debug\VPAssign1.pdb
+C:\Users\DELL\source\repos\VPAssign1\obj\Debug\VPAssign1.exe.config
+C:\Users\DELL\source\repos\VPAssign1\obj\Debug\StockROIApp.Form2.resources
